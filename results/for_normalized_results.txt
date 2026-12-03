@@ -1,0 +1,299 @@
+FoR DATASET - SINGLE-MODEL RESULTS (BOTH CHECKPOINT TYPES)
+======================================================================
+
+############################################################
+  Results for Checkpoints Selected by EER
+############################################################
+
+  orijinal_seed_27
+  --------------------------------------------------
+    EER:       6.3713%
+    Accuracy:  93.61%
+    Precision: 93.87%
+    Recall:    93.63%
+    F1-Score:  93.75%
+    Trials:    4634
+
+  orijinal_seed_666
+  --------------------------------------------------
+    EER:       1.1392%
+    Accuracy:  97.95%
+    Precision: 97.18%
+    Recall:    98.86%
+    F1-Score:  98.01%
+    Trials:    4634
+
+  orijinal_seed_13
+  --------------------------------------------------
+    EER:       1.8565%
+    Accuracy:  98.19%
+    Precision: 98.31%
+    Recall:    98.14%
+    F1-Score:  98.23%
+    Trials:    4634
+
+  orijinal_seed_7777
+  --------------------------------------------------
+    EER:       3.8397%
+    Accuracy:  96.16%
+    Precision: 96.32%
+    Recall:    96.16%
+    F1-Score:  96.24%
+    Trials:    4634
+
+  orijinal_ocsoftmax_seed_27
+  --------------------------------------------------
+    EER:       2.0253%
+    Accuracy:  97.97%
+    Precision: 98.06%
+    Recall:    97.97%
+    F1-Score:  98.02%
+    Trials:    4634
+
+  orijinal_ocsoftmax_seed_666
+  --------------------------------------------------
+    EER:       1.6034%
+    Accuracy:  98.40%
+    Precision: 98.48%
+    Recall:    98.40%
+    F1-Score:  98.44%
+    Trials:    4634
+
+  orijinal_ocsoftmax_seed_13
+  --------------------------------------------------
+    EER:       2.0253%
+    Accuracy:  97.97%
+    Precision: 98.06%
+    Recall:    97.97%
+    F1-Score:  98.02%
+    Trials:    4634
+
+  orijinal_ocsoftmax_seed_7777
+  --------------------------------------------------
+    EER:       1.2658%
+    Accuracy:  98.73%
+    Precision: 98.78%
+    Recall:    98.73%
+    F1-Score:  98.76%
+    Trials:    4634
+
+  transformer_seed_27
+  --------------------------------------------------
+    EER:       1.7300%
+    Accuracy:  98.30%
+    Precision: 98.39%
+    Recall:    98.27%
+    F1-Score:  98.33%
+    Trials:    4634
+
+  transformer_seed_666
+  --------------------------------------------------
+    EER:       1.3924%
+    Accuracy:  98.60%
+    Precision: 98.65%
+    Recall:    98.61%
+    F1-Score:  98.63%
+    Trials:    4634
+
+  transformer_seed_13
+  --------------------------------------------------
+    EER:       2.7426%
+    Accuracy:  97.26%
+    Precision: 97.38%
+    Recall:    97.26%
+    F1-Score:  97.32%
+    Trials:    4634
+
+  transformer_seed_7777
+  --------------------------------------------------
+    EER:       2.7848%
+    Accuracy:  97.22%
+    Precision: 97.34%
+    Recall:    97.22%
+    F1-Score:  97.28%
+    Trials:    4634
+
+  conformer_seed_27
+  --------------------------------------------------
+    EER:       4.5992%
+    Accuracy:  95.40%
+    Precision: 95.60%
+    Recall:    95.40%
+    F1-Score:  95.50%
+    Trials:    4634
+
+  conformer_seed_666
+  --------------------------------------------------
+    EER:       12.8270%
+    Accuracy:  87.35%
+    Precision: 87.99%
+    Recall:    87.17%
+    F1-Score:  87.58%
+    Trials:    4634
+
+  conformer_seed_13
+  --------------------------------------------------
+    EER:       6.7932%
+    Accuracy:  93.20%
+    Precision: 93.48%
+    Recall:    93.21%
+    F1-Score:  93.34%
+    Trials:    4634
+
+  conformer_seed_7777
+  --------------------------------------------------
+    EER:       2.0675%
+    Accuracy:  97.93%
+    Precision: 98.02%
+    Recall:    97.93%
+    F1-Score:  97.97%
+    Trials:    4634
+
+
+############################################################
+  Results for Checkpoints Selected by Loss
+############################################################
+
+  orijinal_seed_27
+  --------------------------------------------------
+    EER:       6.3713%
+    Accuracy:  93.61%
+    Precision: 93.87%
+    Recall:    93.63%
+    F1-Score:  93.75%
+    Trials:    4634
+
+  orijinal_seed_666
+  --------------------------------------------------
+    EER:       4.3038%
+    Accuracy:  95.71%
+    Precision: 95.90%
+    Recall:    95.70%
+    F1-Score:  95.80%
+    Trials:    4634
+
+  orijinal_seed_13
+  --------------------------------------------------
+    EER:       1.8565%
+    Accuracy:  98.19%
+    Precision: 98.31%
+    Recall:    98.14%
+    F1-Score:  98.23%
+    Trials:    4634
+
+  orijinal_seed_7777
+  --------------------------------------------------
+    EER:       6.2869%
+    Accuracy:  93.72%
+    Precision: 93.99%
+    Recall:    93.71%
+    F1-Score:  93.85%
+    Trials:    4634
+
+  orijinal_ocsoftmax_seed_27
+  --------------------------------------------------
+    EER:       1.9409%
+    Accuracy:  98.08%
+    Precision: 98.18%
+    Recall:    98.06%
+    F1-Score:  98.12%
+    Trials:    4634
+
+  orijinal_ocsoftmax_seed_666
+  --------------------------------------------------
+    EER:       0.8861%
+    Accuracy:  99.16%
+    Precision: 99.24%
+    Recall:    99.11%
+    F1-Score:  99.18%
+    Trials:    4634
+
+  orijinal_ocsoftmax_seed_13
+  --------------------------------------------------
+    EER:       0.5485%
+    Accuracy:  99.42%
+    Precision: 99.41%
+    Recall:    99.45%
+    F1-Score:  99.43%
+    Trials:    4634
+
+  orijinal_ocsoftmax_seed_7777
+  --------------------------------------------------
+    EER:       3.2489%
+    Accuracy:  96.76%
+    Precision: 96.91%
+    Recall:    96.75%
+    F1-Score:  96.83%
+    Trials:    4634
+
+  transformer_seed_27
+  --------------------------------------------------
+    EER:       31.2236%
+    Accuracy:  68.80%
+    Precision: 69.78%
+    Recall:    68.78%
+    F1-Score:  69.27%
+    Trials:    4634
+
+  transformer_seed_666
+  --------------------------------------------------
+    EER:       2.3207%
+    Accuracy:  97.69%
+    Precision: 97.80%
+    Recall:    97.68%
+    F1-Score:  97.74%
+    Trials:    4634
+
+  transformer_seed_13
+  --------------------------------------------------
+    EER:       1.9831%
+    Accuracy:  98.01%
+    Precision: 98.10%
+    Recall:    98.02%
+    F1-Score:  98.06%
+    Trials:    4634
+
+  transformer_seed_7777
+  --------------------------------------------------
+    EER:       5.2743%
+    Accuracy:  94.73%
+    Precision: 94.97%
+    Recall:    94.73%
+    F1-Score:  94.85%
+    Trials:    4634
+
+  conformer_seed_27
+  --------------------------------------------------
+    EER:       5.2743%
+    Accuracy:  94.71%
+    Precision: 94.93%
+    Recall:    94.73%
+    F1-Score:  94.83%
+    Trials:    4634
+
+  conformer_seed_666
+  --------------------------------------------------
+    EER:       2.4473%
+    Accuracy:  97.52%
+    Precision: 97.59%
+    Recall:    97.55%
+    F1-Score:  97.57%
+    Trials:    4634
+
+  conformer_seed_13
+  --------------------------------------------------
+    EER:       4.1350%
+    Accuracy:  95.86%
+    Precision: 96.03%
+    Recall:    95.86%
+    F1-Score:  95.95%
+    Trials:    4634
+
+  conformer_seed_7777
+  --------------------------------------------------
+    EER:       7.6793%
+    Accuracy:  92.34%
+    Precision: 92.67%
+    Recall:    92.32%
+    F1-Score:  92.50%
+    Trials:    4634

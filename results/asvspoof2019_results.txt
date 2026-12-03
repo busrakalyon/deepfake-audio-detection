@@ -1,0 +1,698 @@
+ASVSPOOF 2019 LA - COMPREHENSIVE TEST RESULTS
+============================================================
+
+SINGLE-MODEL RESULTS
+----------------------------------------
+MODEL: Orig_012
+  EER:       0.1222%
+  min t-DCF: 0.0033
+  Accuracy:  99.88%
+  F1-Score:  99.93%
+  Precision: 99.99%
+  Recall:    99.88%
+----------------------------------------
+MODEL: OC_27_Loss
+  EER:       0.3505%
+  min t-DCF: 0.0104
+  Accuracy:  99.65%
+  F1-Score:  99.81%
+  Precision: 99.96%
+  Recall:    99.65%
+----------------------------------------
+MODEL: OC_27_EER
+  EER:       0.3952%
+  min t-DCF: 0.0117
+  Accuracy:  99.60%
+  F1-Score:  99.78%
+  Precision: 99.95%
+  Recall:    99.60%
+----------------------------------------
+MODEL: OC_666_EER
+  EER:       0.4620%
+  min t-DCF: 0.0132
+  Accuracy:  99.54%
+  F1-Score:  99.74%
+  Precision: 99.95%
+  Recall:    99.54%
+----------------------------------------
+MODEL: Trans_13_Loss
+  EER:       0.1768%
+  min t-DCF: 0.0049
+  Accuracy:  99.82%
+  F1-Score:  99.90%
+  Precision: 99.98%
+  Recall:    99.82%
+----------------------------------------
+MODEL: Trans_13_EER
+  EER:       0.1907%
+  min t-DCF: 0.0049
+  Accuracy:  99.81%
+  F1-Score:  99.89%
+  Precision: 99.98%
+  Recall:    99.81%
+----------------------------------------
+MODEL: Trans_666_Loss
+  EER:       0.1883%
+  min t-DCF: 0.0048
+  Accuracy:  99.81%
+  F1-Score:  99.90%
+  Precision: 99.98%
+  Recall:    99.81%
+----------------------------------------
+MODEL: Conf_7777_EER
+  EER:       0.1792%
+  min t-DCF: 0.0051
+  Accuracy:  99.82%
+  F1-Score:  99.90%
+  Precision: 99.98%
+  Recall:    99.82%
+----------------------------------------
+MODEL: Conf_666_Loss
+  EER:       0.2314%
+  min t-DCF: 0.0051
+  Accuracy:  99.77%
+  F1-Score:  99.87%
+  Precision: 99.97%
+  Recall:    99.77%
+----------------------------------------
+MODEL: Conf_666_EER
+  EER:       0.2314%
+  min t-DCF: 0.0051
+  Accuracy:  99.77%
+  F1-Score:  99.87%
+  Precision: 99.97%
+  Recall:    99.77%
+----------------------------------------
+
+ENSEMBLE RESULTS
+========================================
+MODEL: OC_Ensemble (666_EER + 27_EER)
+  EER:       0.3260%
+  min t-DCF: 0.0096
+  Accuracy:  99.67%
+  F1-Score:  99.82%
+  Precision: 99.96%
+  Recall:    99.67%
+----------------------------------------
+MODEL: Trans_Ensemble (666_Loss + 13_Loss)
+  EER:       0.1215%
+  min t-DCF: 0.0034
+  Accuracy:  99.88%
+  F1-Score:  99.93%
+  Precision: 99.99%
+  Recall:    99.88%
+----------------------------------------
+MODEL: Conf_Ensemble (666_EER + 7777_EER)
+  EER:       0.1499%
+  min t-DCF: 0.0039
+  Accuracy:  99.85%
+  F1-Score:  99.92%
+  Precision: 99.98%
+  Recall:    99.85%
+----------------------------------------
+
+
+CROSS-ARCHITECTURE ENSEMBLES (SIMPLE AVERAGING)
+==================================================
+MODEL: Orig + Trans13L
+  EER: 0.1222%  min t-DCF: 0.0032  ACC: 99.88%
+----------------------------------------
+MODEL: Orig + OC27EER
+  EER: 0.1222%  min t-DCF: 0.0031  ACC: 99.88%
+----------------------------------------
+MODEL: Orig + Trans13L + OC27EER
+  EER: 0.1222%  min t-DCF: 0.0031  ACC: 99.88%
+----------------------------------------
+MODEL: Orig + Trans13L + OC27L
+  EER: 0.1222%  min t-DCF: 0.0031  ACC: 99.88%
+----------------------------------------
+MODEL: Orig + Trans13L + Conf7777
+  EER: 0.1222%  min t-DCF: 0.0032  ACC: 99.88%
+----------------------------------------
+MODEL: Orig + OC27EER + Trans13L + Conf7777
+  EER: 0.1222%  min t-DCF: 0.0030  ACC: 99.88%
+----------------------------------------
+MODEL: ALL 4 Best (Orig+OC27L+T13L+C7777)
+  EER: 0.1222%  min t-DCF: 0.0031  ACC: 99.88%
+----------------------------------------
+
+Z-NORMALIZED CROSS-ARCHITECTURE ENSEMBLES
+==================================================
+MODEL: ZN_Orig + Trans13L
+  EER: 0.1084%  min t-DCF: 0.0032  ACC: 99.89%
+----------------------------------------
+MODEL: ZN_Orig + OC27EER
+  EER: 0.1630%  min t-DCF: 0.0041  ACC: 99.84%
+----------------------------------------
+MODEL: ZN_Orig + Trans13L + OC27EER
+  EER: 0.1345%  min t-DCF: 0.0037  ACC: 99.87%
+----------------------------------------
+MODEL: ZN_Orig + Trans13L + OC27L
+  EER: 0.1199%  min t-DCF: 0.0033  ACC: 99.88%
+----------------------------------------
+MODEL: ZN_Orig + Trans13L + Conf7777
+  EER: 0.1084%  min t-DCF: 0.0030  ACC: 99.89%
+----------------------------------------
+MODEL: ZN_Orig + OC27EER + Trans13L + Conf7777
+  EER: 0.1199%  min t-DCF: 0.0034  ACC: 99.88%
+----------------------------------------
+MODEL: ZN_ALL 4 Best (Orig+OC27L+T13L+C7777)
+  EER: 0.1092%  min t-DCF: 0.0030  ACC: 99.89%
+----------------------------------------
+
+WEIGHTED ENSEMBLES
+==================================================
+MODEL: W_Orig(0.6)+Trans13L(0.4)
+  EER: 0.1222%  min t-DCF: 0.0032  ACC: 99.88%
+----------------------------------------
+MODEL: W_Orig(0.5)+Trans13L(0.3)+OC27EER(0.2)
+  EER: 0.1222%  min t-DCF: 0.0032  ACC: 99.88%
+----------------------------------------
+MODEL: W_Orig(0.4)+Trans13L(0.3)+OC27L(0.2)+Conf7777(0.1)
+  EER: 0.1222%  min t-DCF: 0.0032  ACC: 99.88%
+----------------------------------------
+
+Z-NORMALIZED WEIGHTED ENSEMBLES
+==================================================
+MODEL: ZNW_W_Orig(0.6)+Trans13L(0.4)
+  EER: 0.1084%  min t-DCF: 0.0032  ACC: 99.89%
+----------------------------------------
+MODEL: ZNW_W_Orig(0.5)+Trans13L(0.3)+OC27EER(0.2)
+  EER: 0.1084%  min t-DCF: 0.0032  ACC: 99.89%
+----------------------------------------
+MODEL: ZNW_W_Orig(0.4)+Trans13L(0.3)+OC27L(0.2)+Conf7777(0.1)
+  EER: 0.1084%  min t-DCF: 0.0030  ACC: 99.89%
+----------------------------------------
+
+AUTOMATED SEARCH FOR THE BEST ENSEMBLES
+==================================================
+Best 2-model ensemble: Orig_012 + OC_27_Loss
+  EER: 0.1222%  min t-DCF: 0.0032  ACC: 99.88%
+----------------------------------------
+Best 3-model ensemble: Orig_012 + OC_27_Loss + OC_27_EER
+  EER: 0.1222%  min t-DCF: 0.0031  ACC: 99.88%
+----------------------------------------
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_27
+  EER:       21.6912%
+  Accuracy:  78.22%
+  F1-Score:  78.20%
+  Precision: 78.27%
+  Recall:    78.12%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_666
+  EER:       22.0588%
+  Accuracy:  77.94%
+  F1-Score:  77.90%
+  Precision: 78.04%
+  Recall:    77.76%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_13
+  EER:       20.2206%
+  Accuracy:  79.69%
+  F1-Score:  79.67%
+  Precision: 79.74%
+  Recall:    79.60%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_7777
+  EER:       22.6103%
+  Accuracy:  77.30%
+  F1-Score:  77.28%
+  Precision: 77.35%
+  Recall:    77.21%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_ocsoftmax_seed_27
+  EER:       19.8529%
+  Accuracy:  80.06%
+  F1-Score:  80.04%
+  Precision: 80.11%
+  Recall:    79.96%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_ocsoftmax_seed_666
+  EER:       19.3015%
+  Accuracy:  80.70%
+  F1-Score:  80.66%
+  Precision: 80.81%
+  Recall:    80.51%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_ocsoftmax_seed_13
+  EER:       20.0368%
+  Accuracy:  80.06%
+  F1-Score:  80.04%
+  Precision: 80.11%
+  Recall:    79.96%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_ocsoftmax_seed_7777
+  EER:       19.8529%
+  Accuracy:  80.24%
+  F1-Score:  80.22%
+  Precision: 80.29%
+  Recall:    80.15%
+
+----------------------------------------
+FoR DATASET - MODEL: transformer_seed_27
+  EER:       18.9338%
+  Accuracy:  80.97%
+  F1-Score:  80.96%
+  Precision: 81.03%
+  Recall:    80.88%
+
+----------------------------------------
+FoR DATASET - MODEL: transformer_seed_666
+  EER:       19.6691%
+  Accuracy:  80.24%
+  F1-Score:  80.22%
+  Precision: 80.29%
+  Recall:    80.15%
+
+----------------------------------------
+FoR DATASET - MODEL: transformer_seed_13
+  EER:       19.4853%
+  Accuracy:  80.42%
+  F1-Score:  80.40%
+  Precision: 80.48%
+  Recall:    80.33%
+
+----------------------------------------
+FoR DATASET - MODEL: transformer_seed_7777
+  EER:       19.3015%
+  Accuracy:  80.79%
+  F1-Score:  80.77%
+  Precision: 80.85%
+  Recall:    80.70%
+
+----------------------------------------
+FoR DATASET - MODEL: conformer_seed_27
+  EER:       20.5882%
+  Accuracy:  79.50%
+  F1-Score:  79.48%
+  Precision: 79.56%
+  Recall:    79.41%
+
+----------------------------------------
+FoR DATASET - MODEL: conformer_seed_666
+  EER:       19.6691%
+  Accuracy:  80.24%
+  F1-Score:  80.22%
+  Precision: 80.29%
+  Recall:    80.15%
+
+----------------------------------------
+FoR DATASET - MODEL: conformer_seed_13
+  EER:       22.2426%
+  Accuracy:  77.67%
+  F1-Score:  77.64%
+  Precision: 77.72%
+  Recall:    77.57%
+
+----------------------------------------
+FoR DATASET - MODEL: conformer_seed_7777
+  EER:       19.4853%
+  Accuracy:  80.42%
+  F1-Score:  80.40%
+  Precision: 80.48%
+  Recall:    80.33%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_27
+  EER:       20.0368%
+  Accuracy:  80.06%
+  F1-Score:  80.04%
+  Precision: 80.11%
+  Recall:    79.96%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_27
+  EER:       50.0864%
+  Accuracy:  49.94%
+  F1-Score:  50.49%
+  Precision: 51.08%
+  Recall:    49.92%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_666
+  EER:       50.0432%
+  Accuracy:  49.96%
+  F1-Score:  50.50%
+  Precision: 51.10%
+  Recall:    49.92%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_27
+  EER:       13.7131%
+  Accuracy:  86.30%
+  F1-Score:  86.56%
+  Precision: 86.84%
+  Recall:    86.29%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_666
+  EER:       4.2616%
+  Accuracy:  95.75%
+  F1-Score:  95.84%
+  Precision: 95.94%
+  Recall:    95.74%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_13
+  EER:       14.9367%
+  Accuracy:  85.09%
+  F1-Score:  85.37%
+  Precision: 85.68%
+  Recall:    85.06%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_27
+  EER:       3.9241%
+  Accuracy:  96.09%
+  F1-Score:  96.18%
+  Precision: 96.28%
+  Recall:    96.08%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_666
+  EER:       7.2152%
+  Accuracy:  92.79%
+  F1-Score:  92.94%
+  Precision: 93.10%
+  Recall:    92.78%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_13
+  EER:       9.1561%
+  Accuracy:  90.87%
+  F1-Score:  91.06%
+  Precision: 91.27%
+  Recall:    90.84%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_7777
+  EER:       10.4641%
+  Accuracy:  89.58%
+  F1-Score:  89.78%
+  Precision: 90.03%
+  Recall:    89.54%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_ocsoftmax_seed_27
+  EER:       24.0928%
+  Accuracy:  75.94%
+  F1-Score:  76.34%
+  Precision: 76.78%
+  Recall:    75.91%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_ocsoftmax_seed_666
+  EER:       16.2447%
+  Accuracy:  83.73%
+  F1-Score:  84.04%
+  Precision: 84.32%
+  Recall:    83.76%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_ocsoftmax_seed_13
+  EER:       17.5105%
+  Accuracy:  82.50%
+  F1-Score:  82.82%
+  Precision: 83.16%
+  Recall:    82.49%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_ocsoftmax_seed_7777
+  EER:       9.3671%
+  Accuracy:  90.63%
+  F1-Score:  90.82%
+  Precision: 91.02%
+  Recall:    90.63%
+
+----------------------------------------
+FoR DATASET - MODEL: transformer_seed_27
+  EER:       30.6329%
+  Accuracy:  69.38%
+  F1-Score:  69.85%
+  Precision: 70.35%
+  Recall:    69.37%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_27
+  EER:       5.5147%
+  Accuracy:  94.58%
+  F1-Score:  94.57%
+  Precision: 94.66%
+  Recall:    94.49%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_666
+  EER:       5.6985%
+  Accuracy:  94.39%
+  F1-Score:  94.39%
+  Precision: 94.48%
+  Recall:    94.30%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_13
+  EER:       1.2868%
+  Accuracy:  98.81%
+  F1-Score:  98.80%
+  Precision: 98.90%
+  Recall:    98.71%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_7777
+  EER:       4.4118%
+  Accuracy:  95.59%
+  F1-Score:  95.59%
+  Precision: 95.59%
+  Recall:    95.59%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_ocsoftmax_seed_27
+  EER:       0.9191%
+  Accuracy:  98.99%
+  F1-Score:  98.99%
+  Precision: 98.90%
+  Recall:    99.08%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_ocsoftmax_seed_666
+  EER:       0.0000%
+  Accuracy:  100.00%
+  F1-Score:  100.00%
+  Precision: 100.00%
+  Recall:    100.00%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_ocsoftmax_seed_13
+  EER:       0.7353%
+  Accuracy:  99.26%
+  F1-Score:  99.26%
+  Precision: 99.26%
+  Recall:    99.26%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_ocsoftmax_seed_7777
+  EER:       3.4926%
+  Accuracy:  96.60%
+  F1-Score:  96.60%
+  Precision: 96.69%
+  Recall:    96.51%
+
+----------------------------------------
+FoR DATASET - MODEL: transformer_seed_27
+  EER:       8.6397%
+  Accuracy:  91.45%
+  F1-Score:  91.44%
+  Precision: 91.53%
+  Recall:    91.36%
+
+----------------------------------------
+FoR DATASET - MODEL: transformer_seed_666
+  EER:       0.9191%
+  Accuracy:  99.08%
+  F1-Score:  99.08%
+  Precision: 99.08%
+  Recall:    99.08%
+
+----------------------------------------
+FoR DATASET - MODEL: transformer_seed_13
+  EER:       26.1029%
+  Accuracy:  73.81%
+  F1-Score:  73.83%
+  Precision: 73.76%
+  Recall:    73.90%
+
+----------------------------------------
+FoR DATASET - MODEL: transformer_seed_7777
+  EER:       0.9191%
+  Accuracy:  99.08%
+  F1-Score:  99.08%
+  Precision: 99.08%
+  Recall:    99.08%
+
+----------------------------------------
+FoR DATASET - MODEL: conformer_seed_27
+  EER:       0.9191%
+  Accuracy:  99.17%
+  F1-Score:  99.17%
+  Precision: 99.26%
+  Recall:    99.08%
+
+----------------------------------------
+FoR DATASET - MODEL: conformer_seed_666
+  EER:       6.4338%
+  Accuracy:  93.57%
+  F1-Score:  93.57%
+  Precision: 93.57%
+  Recall:    93.57%
+
+----------------------------------------
+FoR DATASET - MODEL: conformer_seed_13
+  EER:       6.8015%
+  Accuracy:  93.20%
+  F1-Score:  93.20%
+  Precision: 93.20%
+  Recall:    93.20%
+
+----------------------------------------
+FoR DATASET - MODEL: conformer_seed_7777
+  EER:       7.7206%
+  Accuracy:  92.19%
+  F1-Score:  92.19%
+  Precision: 92.11%
+  Recall:    92.28%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_27
+  EER:       1.2868%
+  Accuracy:  98.71%
+  F1-Score:  98.71%
+  Precision: 98.71%
+  Recall:    98.71%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_666
+  EER:       3.6765%
+  Accuracy:  96.23%
+  F1-Score:  96.24%
+  Precision: 96.15%
+  Recall:    96.32%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_13
+  EER:       1.6544%
+  Accuracy:  98.44%
+  F1-Score:  98.44%
+  Precision: 98.53%
+  Recall:    98.35%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_seed_7777
+  EER:       2.9412%
+  Accuracy:  97.15%
+  F1-Score:  97.15%
+  Precision: 97.24%
+  Recall:    97.06%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_ocsoftmax_seed_27
+  EER:       0.1838%
+  Accuracy:  99.82%
+  F1-Score:  99.82%
+  Precision: 99.82%
+  Recall:    99.82%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_ocsoftmax_seed_666
+  EER:       0.0000%
+  Accuracy:  99.91%
+  F1-Score:  99.91%
+  Precision: 99.82%
+  Recall:    100.00%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_ocsoftmax_seed_13
+  EER:       0.7353%
+  Accuracy:  99.26%
+  F1-Score:  99.26%
+  Precision: 99.26%
+  Recall:    99.26%
+
+----------------------------------------
+FoR DATASET - MODEL: orijinal_ocsoftmax_seed_7777
+  EER:       0.3676%
+  Accuracy:  99.63%
+  F1-Score:  99.63%
+  Precision: 99.63%
+  Recall:    99.63%
+
+----------------------------------------
+FoR DATASET - MODEL: transformer_seed_27
+  EER:       0.7353%
+  Accuracy:  99.26%
+  F1-Score:  99.26%
+  Precision: 99.26%
+  Recall:    99.26%
+
+----------------------------------------
+FoR DATASET - MODEL: transformer_seed_666
+  EER:       0.7353%
+  Accuracy:  99.36%
+  F1-Score:  99.36%
+  Precision: 99.45%
+  Recall:    99.26%
+
+----------------------------------------
+FoR DATASET - MODEL: transformer_seed_13
+  EER:       1.6544%
+  Accuracy:  98.35%
+  F1-Score:  98.35%
+  Precision: 98.35%
+  Recall:    98.35%
+
+----------------------------------------
+FoR DATASET - MODEL: transformer_seed_7777
+  EER:       0.3676%
+  Accuracy:  99.82%
+  F1-Score:  99.82%
+  Precision: 100.00%
+  Recall:    99.63%
+
+----------------------------------------
+FoR DATASET - MODEL: conformer_seed_27
+  EER:       0.9191%
+  Accuracy:  99.36%
+  F1-Score:  99.35%
+  Precision: 99.63%
+  Recall:    99.08%
+
+----------------------------------------
+FoR DATASET - MODEL: conformer_seed_666
+  EER:       0.9191%
+  Accuracy:  98.99%
+  F1-Score:  98.99%
+  Precision: 98.90%
+  Recall:    99.08%
+
+----------------------------------------
+FoR DATASET - MODEL: conformer_seed_13
+  EER:       2.0221%
+  Accuracy:  97.98%
+  F1-Score:  97.98%
+  Precision: 97.98%
+  Recall:    97.98%
+
+----------------------------------------
+FoR DATASET - MODEL: conformer_seed_7777
+  EER:       1.6544%
+  Accuracy:  98.35%
+  F1-Score:  98.35%
+  Precision: 98.35%
+  Recall:    98.35%

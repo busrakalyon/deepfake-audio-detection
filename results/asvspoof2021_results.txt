@@ -1,0 +1,193 @@
+ASVSPOOF 2021 LA - COMPREHENSIVE TEST RESULTS (FIXED v2)
+============================================================
+
+SINGLE-MODEL RESULTS
+----------------------------------------
+MODEL: Orig_012
+  EER:       7.7064%
+  min t-DCF: 0.3811
+  Accuracy:  92.29%
+  F1-Score:  95.56%
+  Precision: 99.06%
+  Recall:    92.29%
+----------------------------------------
+MODEL: OC_27_Loss
+  EER:       9.2949%
+  min t-DCF: 0.4203
+  Accuracy:  90.70%
+  F1-Score:  94.60%
+  Precision: 98.85%
+  Recall:    90.70%
+----------------------------------------
+MODEL: OC_27_EER
+  EER:       9.0992%
+  min t-DCF: 0.4259
+  Accuracy:  90.90%
+  F1-Score:  94.72%
+  Precision: 98.88%
+  Recall:    90.90%
+----------------------------------------
+MODEL: OC_666_EER
+  EER:       9.9981%
+  min t-DCF: 0.4271
+  Accuracy:  90.00%
+  F1-Score:  94.18%
+  Precision: 98.76%
+  Recall:    90.00%
+----------------------------------------
+MODEL: Trans_13_Loss
+  EER:       8.1292%
+  min t-DCF: 0.4042
+  Accuracy:  91.87%
+  F1-Score:  95.31%
+  Precision: 99.01%
+  Recall:    91.87%
+----------------------------------------
+MODEL: Trans_13_EER
+  EER:       10.3408%
+  min t-DCF: 0.4033
+  Accuracy:  89.66%
+  F1-Score:  93.97%
+  Precision: 98.71%
+  Recall:    89.66%
+----------------------------------------
+MODEL: Trans_666_Loss
+  EER:       14.4589%
+  min t-DCF: 0.4947
+  Accuracy:  85.54%
+  F1-Score:  91.40%
+  Precision: 98.12%
+  Recall:    85.54%
+----------------------------------------
+MODEL: Conf_7777_EER
+  EER:       13.3115%
+  min t-DCF: 0.5130
+  Accuracy:  86.69%
+  F1-Score:  92.13%
+  Precision: 98.29%
+  Recall:    86.69%
+----------------------------------------
+MODEL: Conf_666_Loss
+  EER:       14.8872%
+  min t-DCF: 0.6037
+  Accuracy:  85.11%
+  F1-Score:  91.13%
+  Precision: 98.06%
+  Recall:    85.11%
+----------------------------------------
+MODEL: Conf_666_EER
+  EER:       14.8872%
+  min t-DCF: 0.6037
+  Accuracy:  85.11%
+  F1-Score:  91.13%
+  Precision: 98.06%
+  Recall:    85.11%
+----------------------------------------
+
+ENSEMBLE RESULTS
+========================================
+MODEL: OC_Ensemble (666_EER + 27_EER)
+  EER:       9.2566%
+  min t-DCF: 0.4192
+  Accuracy:  90.74%
+  F1-Score:  94.63%
+  Precision: 98.86%
+  Recall:    90.74%
+----------------------------------------
+MODEL: Trans_Ensemble (666_Loss + 13_Loss)
+  EER:       8.7796%
+  min t-DCF: 0.4134
+  Accuracy:  91.22%
+  F1-Score:  94.92%
+  Precision: 98.92%
+  Recall:    91.22%
+----------------------------------------
+MODEL: Conf_Ensemble (666_EER + 7777_EER)
+  EER:       13.3968%
+  min t-DCF: 0.5339
+  Accuracy:  86.60%
+  F1-Score:  92.07%
+  Precision: 98.28%
+  Recall:    86.60%
+----------------------------------------
+
+CROSS-ARCHITECTURE ENSEMBLES (SIMPLE AVERAGING)
+==================================================
+MODEL: Orig + Trans13L
+  EER: 7.3704%  min t-DCF: 0.3703  ACC: 92.63%
+----------------------------------------
+MODEL: Orig + OC27EER
+  EER: 7.5384%  min t-DCF: 0.3757  ACC: 92.46%
+----------------------------------------
+MODEL: Orig + Trans13L + OC27EER
+  EER: 7.2729%  min t-DCF: 0.3676  ACC: 92.73%
+----------------------------------------
+MODEL: Orig + Trans13L + OC27L
+  EER: 7.3276%  min t-DCF: 0.3684  ACC: 92.67%
+----------------------------------------
+MODEL: Orig + Trans13L + Conf7777
+  EER: 7.5557%  min t-DCF: 0.3735  ACC: 92.44%
+----------------------------------------
+MODEL: Orig + OC27EER + Trans13L + Conf7777
+  EER: 7.4898%  min t-DCF: 0.3717  ACC: 92.51%
+----------------------------------------
+MODEL: ALL 4 Best (Orig+OC27L+T13L+C7777)
+  EER: 7.5603%  min t-DCF: 0.3720  ACC: 92.44%
+----------------------------------------
+
+Z-NORMALIZED CROSS-ARCHITECTURE ENSEMBLES
+==================================================
+MODEL: ZN_Orig + Trans13L
+  EER: 6.9205%  min t-DCF: 0.3516  ACC: 93.08%
+----------------------------------------
+MODEL: ZN_Orig + OC27EER
+  EER: 7.9017%  min t-DCF: 0.3827  ACC: 92.10%
+----------------------------------------
+MODEL: ZN_Orig + Trans13L + OC27EER
+  EER: 7.4679%  min t-DCF: 0.3681  ACC: 92.53%
+----------------------------------------
+MODEL: ZN_Orig + Trans13L + OC27L
+  EER: 7.4852%  min t-DCF: 0.3690  ACC: 92.51%
+----------------------------------------
+MODEL: ZN_Orig + Trans13L + Conf7777
+  EER: 8.4382%  min t-DCF: 0.3921  ACC: 91.56%
+----------------------------------------
+MODEL: ZN_Orig + OC27EER + Trans13L + Conf7777
+  EER: 8.4598%  min t-DCF: 0.3963  ACC: 91.54%
+----------------------------------------
+MODEL: ZN_ALL 4 Best (Orig+OC27L+T13L+C7777)
+  EER: 8.5038%  min t-DCF: 0.3952  ACC: 91.50%
+----------------------------------------
+
+WEIGHTED ENSEMBLES
+==================================================
+MODEL: W_Orig(0.6)+Trans13L(0.4)
+  EER: 7.4463%  min t-DCF: 0.3728  ACC: 92.55%
+----------------------------------------
+MODEL: W_Orig(0.5)+Trans13L(0.3)+OC27EER(0.2)
+  EER: 7.4463%  min t-DCF: 0.3719  ACC: 92.55%
+----------------------------------------
+MODEL: W_Orig(0.4)+Trans13L(0.3)+OC27L(0.2)+Conf7777(0.1)
+  EER: 7.4785%  min t-DCF: 0.3708  ACC: 92.52%
+----------------------------------------
+
+Z-NORMALIZED WEIGHTED ENSEMBLES
+==================================================
+MODEL: ZNW_W_Orig(0.6)+Trans13L(0.4)
+  EER: 6.9044%  min t-DCF: 0.3508  ACC: 93.10%
+----------------------------------------
+MODEL: ZNW_W_Orig(0.5)+Trans13L(0.3)+OC27EER(0.2)
+  EER: 7.1808%  min t-DCF: 0.3590  ACC: 92.82%
+----------------------------------------
+MODEL: ZNW_W_Orig(0.4)+Trans13L(0.3)+OC27L(0.2)+Conf7777(0.1)
+  EER: 7.6310%  min t-DCF: 0.3707  ACC: 92.37%
+----------------------------------------
+
+AUTOMATED SEARCH FOR THE BEST ENSEMBLES
+==================================================
+Best 2-model ensemble: Orig_012 + Trans_13_Loss
+  EER: 7.3704%  min t-DCF: 0.3703  ACC: 92.63%
+----------------------------------------
+Best 3-model ensemble: Orig_012 + OC_27_EER + Trans_13_Loss
+  EER: 7.2729%  min t-DCF: 0.3676  ACC: 92.73%
+----------------------------------------

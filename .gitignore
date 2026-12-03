@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Datasets and extracted features
+/data/
+
+# Model artifacts
+/models/
+checkpoints*/
+**/checkpoints*/
+
+# Generated experiment outputs
+outputs/
+scores*/
+**/scores*/
+*.log
+*.tmp
+
+# External evaluation packages
+/vendor/
+experiments/asvspoof2019_la/eval_metrics/ASVspoof2019.LA.asv.eval.gi.trl.scores.txt
+
+# Archives and notebooks
+*.zip
+*.tar
+*.tar.gz
+*.7z
+.ipynb_checkpoints/

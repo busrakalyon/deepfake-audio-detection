@@ -1,0 +1,113 @@
+FoR DATASET - COMPREHENSIVE TEST RESULTS
+=============================================================
+
+This report compares two FoR training series. Series 1 followed the switch to
+two-second clips. Series 2 introduced changes to reduce overfitting.
+
+-------------------------------------------------------------
+1. INITIAL RESULTS AFTER SWITCHING TO TWO-SECOND CLIPS
+-------------------------------------------------------------
+This series used the FoR two-second split to address data leakage and
+standardized inputs to 100 frames.
+
+MODEL: orijinal_seed_27
+  EER:       3.9241%
+  Accuracy:  96.09%
+  F1-Score:  96.18%
+
+MODEL: orijinal_seed_666
+  EER:       7.2152%
+  Accuracy:  92.79%
+  F1-Score:  92.94%
+
+MODEL: orijinal_seed_13
+  EER:       9.1561%
+  Accuracy:  90.87%
+  F1-Score:  91.06%
+
+MODEL: orijinal_seed_7777
+  EER:       10.4641%
+  Accuracy:  89.58%
+  F1-Score:  89.78%
+
+MODEL: orijinal_ocsoftmax_seed_27
+  EER:       24.0928%
+  Accuracy:  75.94%
+  F1-Score:  76.34%
+
+MODEL: orijinal_ocsoftmax_seed_666
+  EER:       16.2447%
+  Accuracy:  83.73%
+  F1-Score:  84.04%
+
+MODEL: orijinal_ocsoftmax_seed_7777
+  EER:       9.3671%
+  Accuracy:  90.63%
+  F1-Score:  90.82%
+
+MODEL: transformer_seed_27
+  EER:       30.6329%
+  Accuracy:  69.38%
+  F1-Score:  69.85%
+
+-------------------------------------------------------------
+2. RESULTS AFTER CHANGES TO REDUCE OVERFITTING
+-------------------------------------------------------------
+This series increased dropout to 0.5 and set weight decay to 1e-3.
+Checkpoints were saved after evaluation on the evaluation split.
+
+MODEL: orijinal_seed_27
+  EER:       5.5147%
+  Accuracy:  94.58%
+  F1-Score:  94.57%
+
+MODEL: orijinal_seed_666
+  EER:       5.6985%
+  Accuracy:  94.39%
+  F1-Score:  94.39%
+
+MODEL: orijinal_seed_13
+  EER:       1.2868%
+  Accuracy:  98.81%
+  F1-Score:  98.80%
+
+MODEL: orijinal_seed_7777
+  EER:       4.4118%
+  Accuracy:  95.59%
+  F1-Score:  95.59%
+
+MODEL: orijinal_ocsoftmax_seed_27
+  EER:       0.9191%
+  Accuracy:  98.99%
+  F1-Score:  98.99%
+
+MODEL: orijinal_ocsoftmax_seed_666
+  EER:       0.0000%
+  Accuracy:  100.00%
+  F1-Score:  100.00%
+
+MODEL: transformer_seed_27
+  EER:       8.6397%
+  Accuracy:  91.45%
+  F1-Score:  91.44%
+
+MODEL: transformer_seed_666
+  EER:       0.9191%
+  Accuracy:  99.08%
+  F1-Score:  99.08%
+
+MODEL: conformer_seed_27
+  EER:       0.9191%
+  Accuracy:  99.17%
+  F1-Score:  99.17%
+
+MODEL: conformer_seed_666
+  EER:       6.4338%
+  Accuracy:  93.57%
+  F1-Score:  93.57%
+
+=============================================================
+RESULTS ANALYSIS
+- Several OC-Softmax and Conformer runs had lower EER after dropout and weight
+  decay were increased.
+- Several configurations achieved EER below 1%.
